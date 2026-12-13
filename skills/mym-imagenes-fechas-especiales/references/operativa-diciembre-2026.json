@@ -1,0 +1,34 @@
+{
+  "mes": "2026-12",
+  "indicaciones_por_fecha": [
+    {
+      "fecha": "2026-12-07",
+      "estado": "abierto",
+      "texto_en_imagen": "Trabajamos con normalidad"
+    },
+    {
+      "fecha": "2026-12-08",
+      "estado": "cerrado",
+      "texto_en_imagen": "No trabajamos",
+      "tradicion_local": "En Argentina, el 8 de diciembre las familias suelen armar el arbolito de Navidad con los chicos."
+    },
+    {
+      "fecha": "2026-12-24",
+      "estado": "horario_especial",
+      "texto_en_imagen": "Trabajamos de 7 a 12"
+    },
+    {
+      "fecha": "2026-12-25",
+      "estado": "cerrado",
+      "texto_principal_en_imagen": "Felices Fiestas",
+      "texto_secundario_en_imagen": "Fábrica cerrada"
+    },
+    {
+      "fecha": "2026-12-31",
+      "estado": "horario_especial",
+      "texto_en_imagen": "Trabajamos de 7 a 12",
+      "nombre_en_imagen": "31 de diciembre",
+      "saludo_principal": "Felices Fiestas"
+    }
+  ]
+}
